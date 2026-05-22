@@ -1,0 +1,15 @@
+
+    هذا ملف اختبار لمشروع أمني للمعلومات
+    Test file for information security project
+    
+    التاريخ: 2025-12-22 02:52:27
+    المؤلف: MiniMax Agent
+    
+    هذا الملف يحتوي على معلومات حساسة:
+    - اسم المستخدم: user123
+    - كلمة المرور: secret_password
+    - رقم البطاقة: 1234-5678-9012-3456
+    
+    هذا المحتوى مشفر لأغراض تعليمية فقط.
+    This content is encrypted for educational purposes only.
+    
